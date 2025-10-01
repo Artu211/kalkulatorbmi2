@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Kalkulator BMI</string>
+    <string name="header_text">Oblicz swoje BMI</string>
+    <string name="weight_hint">Waga (kg)</string>
+    <string name="height_hint">Wzrost (cm)</string>
+    <string name="calculate_button">Oblicz</string>
+    <string name="bmi_result_prefix">Twoje BMI:</string>
+    <string name="error_empty_fields">Pola nie mogą być puste!</string>
+    <string name="error_zero_values">Wartości muszą być większe od zera!</string>
+    <string name="bmi_under">Chudy jak zapałka</string>
+    <string name="bmi_normal">Aldente</string>
+    <string name="bmi_overweight">Schudnij poszerzaczu framug</string>
+    <string name="bmi_obesity">There is nothing that we can do... (lepiej nie skacz bo wywalisz ziemie z orbity)</string>
+</resources>
